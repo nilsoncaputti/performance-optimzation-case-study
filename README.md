@@ -1,6 +1,6 @@
 # Case Studies
 
-A collection of real-world engineering case studies covering database performance, third-party API integration, and production reliability.
+Real-world engineering problems I diagnosed and resolved across production environments — covering database performance, third-party API integration, and system reliability.
 
 ---
 
